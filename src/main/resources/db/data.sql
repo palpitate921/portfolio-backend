@@ -1,9 +1,8 @@
 -- ============================================
 -- 初始占位数据（可在后台修改）
--- 密码为 BCrypt 加密的 "admin123"
 -- ============================================
 
--- 管理员账号（用户名 admin / 密码 admin123）
+-- 管理员账号（初始账号 deployed via schema，密码请在后台自行修改）
 INSERT INTO sys_user (username, password)
 SELECT 'admin', '$2a$10$JVpupRuPmMndKBSL6x3uXOYGXTb65zHozTnp0zL4R11gUxpzr6OSa'
 WHERE NOT EXISTS (SELECT 1 FROM sys_user WHERE username = 'admin');
